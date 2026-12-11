@@ -9,5 +9,38 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261211-225752-34CE-BosmaEtAlConjectureSeventeenGreedyThreeSumfreeMembership",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "For integers $d\\ge 2$ and $g\\ge d+1$, let $S_{1,g,g+d}=(a_n)_{n\\ge 1}$ be the increasing sequence of positive integers with first three terms $1,g,g+d$. For each $n>3$, let $a_n$ be the least integer greater than $a_{n-1}$ that is not a sum of three distinct earlier terms.\n\nProve that for every positive integer $z$,\n\n$$\n\\begin{aligned}\nz\\in S_{1,g,g+d}\\quad\\Longleftrightarrow\\quad\n&z\\in\\{1,g,2g+d-1,2g+d\\}\\\\\n&\\text{or}\\quad\n\\bigl(z\\ge g+d\\ \\land\\\nz\\bmod(5g+2d)\\in\\{g+d-2,g+d-1,\\ldots,2g+d-2\\}\\bigr).\n\\end{aligned}\n$$\n\nIn particular, after the first $g+3$ terms, the residues of the sequence modulo $5g+2d$ repeat with period $g+1$.",
+          "title": "Bosma et al.’s Conjecture 17 on two-parameter greedy three-sumfree membership",
+          "value": "The characterization determines all entries in this two-parameter family through four exceptional values and one interval of residues. It gives an explicit period for the tail of the residue sequence."
+        },
+        "zh": {
+          "statement": "设 $d,g$ 为整数，满足 $d\\ge 2$、$g\\ge d+1$。令 $S_{1,g,g+d}=(a_n)_{n\\ge 1}$ 为前三项依次为 $1,g,g+d$ 的严格递增正整数数列。对每个 $n>3$，取 $a_n$ 为大于 $a_{n-1}$ 且不能表示为三个互异在先项之和的最小整数。\n\n证明对每个正整数 $z$ 都有下述等价关系。\n\n$$\n\\begin{aligned}\nz\\in S_{1,g,g+d}\\quad\\Longleftrightarrow\\quad\n&z\\in\\{1,g,2g+d-1,2g+d\\}\\quad\\lor\\\\\n&\n\\bigl(z\\ge g+d\\ \\land\\\nz\\bmod(5g+2d)\\in\\{g+d-2,g+d-1,\\ldots,2g+d-2\\}\\bigr).\n\\end{aligned}\n$$\n\n特别地，从第 $g+4$ 项开始，该数列各项模 $5g+2d$ 的余数以 $g+1$ 为周期重复。",
+          "title": "Bosma 等人的猜想十七：双参数贪心三项无和数列的成员刻画",
+          "value": "该刻画用四个例外值和一个余数区间确定这个双参数族的全部数列项，并给出余数列尾部的显式周期。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Wieb Bosma",
+          "René Bruin",
+          "Robbert Fokkink",
+          "Jonathan Grube",
+          "Anniek Reuijl",
+          "Thian Tromp"
+        ],
+        "locator": "Section Five, Conjecture Seventeen on printed page eighteen. The greedy rule is on printed page sixteen and the seed notation is on printed page seventeen.",
+        "path": "README.md",
+        "prior_credit": "Bosma, Bruin, Fokkink, Grube, Reuijl, and Tromp posed the printed characterization and reported computational evidence from Magma. The fixed TrureTuring formalization proves the full membership equivalence.",
+        "revision": "42dd73ec506a4ce7967e3767e5d5c4d659e6b043",
+        "sha256": "26d0e3bdb9ede2d84cce4d2585328de5bab193c4774d84607278e99cf656e624"
+      },
+      "state": "preparing",
+      "target_digest": "c916cbf6c8aa327f460b30f0d649ee714991a2e7d35de4b6fc51528a86e8e72a"
+    }
+  }
 }
