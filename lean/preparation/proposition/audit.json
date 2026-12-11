@@ -1,0 +1,109 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The least parameter pair is d equal to two and g equal to three. Equality at either lower bound is admitted.",
+      "clause": "parameter-range",
+      "conclusion": "Both inequalities govern the full equivalence, including its exceptional and modular alternatives.",
+      "definitions": "The seed parameters d and g are represented by natural numbers once the displayed inequalities are imposed.",
+      "dependencies": "The type of natural numbers and the two stated inequalities supply the parameter domain directly.",
+      "hypotheses": "The two implications in Lean impose d at least two and g at least one more than d, as in the journal.",
+      "nonvacuity": "The pair d equal to two and g equal to three makes the parameter assumptions simultaneously satisfiable.",
+      "quantifiers": "The proposition ranges over every natural d and g and then over every tested value z.",
+      "scope_and_credit": "Bosma and colleagues give both bounds in Conjecture Seventeen on printed page eighteen. Conjecture Sixteen concerns a last-seed gap of one.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At recursion stage zero the list already contains all three seeds. The manuscript first extends the sequence at its fourth entry.",
+      "clause": "seeds-and-membership",
+      "conclusion": "A term occurs in the sequence exactly when some recursively generated prefix contains it, as expressed on target line twenty-three.",
+      "definitions": "The recursive list stores the initial three positive entries in reverse order, with the current largest term at its head.",
+      "dependencies": "The encoding uses natural numbers, the initial list in Nat.rec, and the existential list membership on target line twenty-three.",
+      "hypotheses": "The parameter inequalities make one, g, and g plus d positive and strictly increasing in the manuscript order.",
+      "nonvacuity": "The initial list contains one and the two other prescribed seeds before any minimum is taken.",
+      "quantifiers": "Every allowed parameter pair has its own sequence. The subscript n in the manuscript runs over positive indices.",
+      "scope_and_credit": "The seed rule comes from printed page sixteen and the seed-subscript notation from printed page seventeen.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Equal values cannot satisfy either strict comparison. Every triple with three distinct indices has its values in increasing order.",
+      "clause": "distinct-earlier-entries",
+      "conclusion": "The Boolean is true precisely when three distinct earlier entries add up to the candidate value.",
+      "definitions": "Strict inequalities on the three values express distinct earlier indices because the forward sequence is strictly increasing.",
+      "dependencies": "Nested List.any and decide implement existential value selection and the value order. Lines twelve through fifteen give the propositional specification.",
+      "hypotheses": "Only the current prefix is searched. The rule starts with the three fixed seeds and prepends a strictly greater value at each step.",
+      "nonvacuity": "The initial prefix has three distinct entries, so the first step already has a genuine triple to test.",
+      "quantifiers": "At each extension the Boolean tests all ordered triples of values in the current list of earlier terms.",
+      "scope_and_credit": "The distinct-index requirement is written explicitly in the greedy rule in Section Five on printed page sixteen.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The first extension starts above the third seed. The fallback head is irrelevant because the lists are nonempty from stage zero onward.",
+      "clause": "least-next-entry",
+      "conclusion": "Prepending the minimum extends the reversed prefix by exactly the least admissible next term.",
+      "definitions": "The list head represents the last term, and Nat.find returns the least natural satisfying both admissibility conditions.",
+      "dependencies": "Nat.find uses the stated witness and decidable tests. The existence proof uses the bound from List.le_sum_of_mem.",
+      "hypotheses": "The next term must exceed the previous term strictly and the Boolean for a sum of three distinct earlier entries must be false.",
+      "nonvacuity": "Every earlier summand is at most the list sum. Three times the list sum plus the head plus one supplies a witness for every step.",
+      "quantifiers": "The recursive step is applied once for each entry after the three seeds. It uses the full prefix constructed by the preceding steps.",
+      "scope_and_credit": "This is the least-next-entry rule on printed page sixteen, used for every admissible parameter pair of Conjecture Seventeen.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At zero the sequence has no entry and all right-side alternatives are false. This additional natural input preserves the positive-integer equivalence.",
+      "clause": "membership-equivalence",
+      "conclusion": "The biconditional both classifies each member and includes every value satisfying one of the two alternatives.",
+      "definitions": "The left side is existential membership in a greedy prefix. The right side is the union of the four exceptions with the gated residue interval.",
+      "dependencies": "The left side uses the recursive greedy definition. The right side uses only natural arithmetic and the positive modulus.",
+      "hypotheses": "The parameter assumptions apply in both directions. The lower bound on z applies specifically to the residue branch.",
+      "nonvacuity": "At the smallest parameter pair the seeds one, three and five all occur. The right side includes one and three as exceptions and five through the interval.",
+      "quantifiers": "For every d and g satisfying the two inequalities the Lean target quantifies every natural z. The manuscript quantifies every positive integer z.",
+      "scope_and_credit": "The equivalence is the original question on printed page eighteen. The TrureTuring theorem covers both directions at the fixed revision.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The last two exceptional values lie below the modulus and exceed the upper residue endpoint by one and two respectively.",
+      "clause": "four-exceptions",
+      "conclusion": "The first two seeds and the last two values of the initial interval are included by their four unconditional equalities.",
+      "definitions": "The manuscript lists four specific values in a set. Lean encodes membership in this set as four equalities joined by disjunction.",
+      "dependencies": "Each equality uses natural addition and multiplication. The fourth equality is followed by the separately gated residue branch.",
+      "hypotheses": "The positive parameter bounds make all four values distinct and make the natural subtraction by one ordinary integer subtraction.",
+      "nonvacuity": "At d equal to two and g equal to three, the exceptional values are one, three, seven, and eight.",
+      "quantifiers": "The four equalities are evaluated for each tested value z and every admissible pair of seed parameters.",
+      "scope_and_credit": "All four exceptions occur in the journal statement of Conjecture Seventeen on printed page eighteen.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At the third seed the remainder is the seed itself and lies in the interval. The earlier arXiv transcription uses a strict cutoff that excludes this seed.",
+      "clause": "modular-branch",
+      "conclusion": "The modular branch holds exactly when the cutoff and both inclusive bounds for the remainder hold together.",
+      "definitions": "The remainder operator gives the least nonnegative residue modulo five times g plus twice d. Two weak inequalities define the inclusive interval.",
+      "dependencies": "The divisor is positive, so natural remainder has the intended residue meaning. The parameter bounds keep both subtractions by two above zero.",
+      "hypotheses": "The residue test is conjoined with the inclusive cutoff at the third seed. The hypotheses make the modulus positive and the interval endpoints nonnegative.",
+      "nonvacuity": "At d equal to two and g equal to three the modulus is nineteen, the interval runs from three through six, and the third seed is five.",
+      "quantifiers": "The same modulus and both residue bounds are tested for every natural z and every admissible d and g.",
+      "scope_and_credit": "The non-strict cutoff and both inclusive endpoints follow the fixed journal edition on printed page eighteen.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The initial interval has g plus one entries. Together with the first two seeds it occupies exactly the first g plus three positions.",
+      "clause": "tail-period-consequence",
+      "conclusion": "The membership equivalence gives two isolated seeds and the initial interval from g plus d through twice g plus d. The later blocks each have g plus one entries, giving the stated residue period.",
+      "definitions": "The residue sequence lists the least nonnegative residues of the original strictly increasing sequence in the same order.",
+      "dependencies": "The periodicity sentence follows from the displayed Lean membership equivalence by grouping the accepted values into successive blocks of the positive modulus.",
+      "hypotheses": "The positive modulus exceeds the entire initial block and the upper residue endpoint. Each later modulus block therefore has the same ordered interval of residues.",
+      "nonvacuity": "At the smallest parameter pair the first six entries are one, three, five, six, seven, and eight. The later nineteen-blocks each contribute four ordered residues.",
+      "quantifiers": "For each admissible parameter pair the claimed period concerns every entry from position g plus four onwards, with one-based indices.",
+      "scope_and_credit": "Printed page eighteen introduces the tail period with In particular. The theorem and the frozen target encode the membership equivalence that implies it.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "cc76fb8c6bc0f72bba76da81a3ced6bc0b55dd2bec4bec0f0c8b51d9c1b5942b",
+  "repository": "lean4human/L4H-20261211-225752-34CE-BosmaEtAlConjectureSeventeenGreedyThreeSumfreeMembership",
+  "reviewer_operation": "site-review-GkvUZbU3eykBTjkmfge9-6t3OLQ9KM3QwqHSOI6TLk4",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Printed pages sixteen and seventeen determine the greedy rule and the seed notation. Conjecture Seventeen on printed page eighteen supplies both parameter bounds and the complete pointwise equivalence. Its period statement follows by splitting the admitted values into the initial segment and later translates of the same closed residue interval. Remarks Eighteen marks the different scope of Conjecture Sixteen. The target includes the full membership equivalence of the journal version, with the extra zero input making both sides false.",
+  "source_digest": "26d0e3bdb9ede2d84cce4d2585328de5bab193c4774d84607278e99cf656e624",
+  "target_id": "proposition"
+}
