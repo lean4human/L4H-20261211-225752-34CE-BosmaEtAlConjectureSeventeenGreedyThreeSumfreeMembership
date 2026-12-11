@@ -24,6 +24,30 @@
           "value": "该刻画用四个例外值和一个余数区间确定这个双参数族的全部数列项，并给出余数列尾部的显式周期。"
         }
       },
+      "review": {
+        "boundary_cases": "Both parameter lower bounds are inclusive. At the third seed the cutoff is attained and its remainder lies in the displayed interval. The residue bounds include both endpoints whenever the cutoff also holds.",
+        "correspondence": {
+          "conclusion": "For every tested value, membership is equivalent to satisfying one of four equalities or meeting the third-seed cutoff and the two inclusive bounds on its remainder.",
+          "correspondence": "The three seeds, strict order of the summands, least choice, universal quantifiers, biconditional, exception list, and closed remainder interval all have direct counterparts in the Lean definition and statement.",
+          "definitions": "Three fixed seeds initialize a reversed prefix. The least larger number that avoids all sums of three distinct prefix entries is prepended. Membership means occurrence in some prefix.",
+          "hypotheses": "The last two seeds differ by at least two and the middle seed is at least one more than that difference. Those are exactly the two natural-number hypotheses.",
+          "reviewer": "site-review-GkvUZbU3eykBTjkmfge9-6t3OLQ9KM3QwqHSOI6TLk4",
+          "scope": "The target is the printed characterization with both parameters universal. The source gives the residue period as its consequence. Remarks Eighteen gives a separate scope to Conjecture Sixteen.",
+          "source_statement": "The target is the membership characterization in Section Five, Conjecture Seventeen, printed page eighteen of Using Walnut to Solve Problems from the OEIS."
+        },
+        "dependencies": "The definition uses Mathlib list operations, decidability, and least natural choice. The later TrureTuring proof is a fixed external citation and does not enter the target definition.",
+        "domains": "The integer parameters satisfying the paper bounds are natural numbers. The paper uses positive tested values. At the extra natural input zero, the sequence and the characterization both exclude the input.",
+        "evidence": {
+          "audit_sha256": "46c9e5874c751551569c421e08a7ea57753f5672295d43250a4c9ff2aafb4a72",
+          "owner_pull_request": 1,
+          "proposal_sha256": "cc76fb8c6bc0f72bba76da81a3ced6bc0b55dd2bec4bec0f0c8b51d9c1b5942b"
+        },
+        "nonvacuity": "The lower bounds allow d equal to two and g equal to three. Every finite prefix admits a next term because a number above three times its sum and its head is larger than every forbidden sum.",
+        "preparer": "site-publication-42dd73ec506a4ce7967e3767e5d5c4d659e6b043",
+        "reviewer": "site-review-GkvUZbU3eykBTjkmfge9-6t3OLQ9KM3QwqHSOI6TLk4",
+        "source_sha256": "26d0e3bdb9ede2d84cce4d2585328de5bab193c4774d84607278e99cf656e624",
+        "target_digest": "c916cbf6c8aa327f460b30f0d649ee714991a2e7d35de4b6fc51528a86e8e72a"
+      },
       "source": {
         "authors": [
           "Wieb Bosma",
@@ -39,7 +63,7 @@
         "revision": "42dd73ec506a4ce7967e3767e5d5c4d659e6b043",
         "sha256": "26d0e3bdb9ede2d84cce4d2585328de5bab193c4774d84607278e99cf656e624"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "c916cbf6c8aa327f460b30f0d649ee714991a2e7d35de4b6fc51528a86e8e72a"
     }
   }
